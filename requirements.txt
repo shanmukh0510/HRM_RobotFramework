@@ -1,0 +1,9 @@
+robotframework
+robotframework-seleniumlibrary
+selenium
+webdriver-manager
+robotframework-pythonlibcore
+robotframework-stacktrace
+robotframework-faker
+robotframework-datadriver
+robotframework-pabot
